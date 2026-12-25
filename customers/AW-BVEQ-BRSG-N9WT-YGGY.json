@@ -1,8 +1,8 @@
 {
-  "version": "1.5.1",
-  "url": "https://github.com/Unique-Dev-tech/alpha-wholesale-updates/releases/download/ashur-gate-v1.5.1/Alpha-Wholesale-Ashur-Gate-1.5.1.exe",
-  "size": 125431703,
-  "sha256": "2e831407df6c10a22e06151097bf3ed053a2517ad25c9d7a1eff084caca9c688",
-  "notes": "Ashur Gate: profit of each invoice in the invoices list (only for users allowed to see cost and profit), phones in Kurdish, Arabic and English, company information.",
-  "sig": "xhVgwY2zzAnPMFEBkV4roYBsSP4IneYOc2IbzdHw2NIKSN7/BywGkOQIpMmLuGLDjc6/z6hd9k8ONKIk80OCBg=="
+  "version": "1.5.2",
+  "url": "https://github.com/Unique-Dev-tech/alpha-wholesale-updates/releases/download/ashur-gate-v1.5.2/Alpha-Wholesale-Ashur-Gate-1.5.2.exe",
+  "size": 125431981,
+  "sha256": "656a4c5c9f55db0e505b7043441d5f1e5495f05de010e0fab388b8d98812a0c3",
+  "notes": "Ashur Gate: phone numbers now read correctly in Kurdish and Arabic on invoices, reports, exports and every screen.",
+  "sig": "XPmn242tSPM7WK2E5WGuSkPDQtnBrkTAgaQKY776XLEeEUXqv1J2dq8JfESXZ9hTZhi3/NI0tBvx0rNv8rwLBA=="
 }
