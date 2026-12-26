@@ -1,8 +1,8 @@
 {
-  "version": "1.5.2",
-  "url": "https://github.com/Unique-Dev-tech/alpha-wholesale-updates/releases/download/ashur-gate-v1.5.2/Alpha-Wholesale-Ashur-Gate-1.5.2.exe",
-  "size": 125431981,
-  "sha256": "656a4c5c9f55db0e505b7043441d5f1e5495f05de010e0fab388b8d98812a0c3",
-  "notes": "Ashur Gate: phone numbers now read correctly in Kurdish and Arabic on invoices, reports, exports and every screen.",
-  "sig": "XPmn242tSPM7WK2E5WGuSkPDQtnBrkTAgaQKY776XLEeEUXqv1J2dq8JfESXZ9hTZhi3/NI0tBvx0rNv8rwLBA=="
+  "version": "1.6.1",
+  "url": "https://github.com/Unique-Dev-tech/alpha-wholesale-updates/releases/download/ashur-gate-v1.6.1/Alpha-Wholesale-Ashur-Gate-1.6.1.exe",
+  "size": 125439820,
+  "sha256": "927750cf7453b54ece68fb40365f3c7c5cdb7db1a1439f19732d931ede865444",
+  "notes": "Ashur Gate: safes and transfers between them, cancel purchases and supplier payments, reports count later payments, and the program repairs itself after a problem.",
+  "sig": "9k+1FBqDNaM22/IbttbZXZbh2aBJeT6Wv8fnAHkyzIlOEHwsfziSN+4xvEoFlTeSAqIfHsKAMA7ZWC2eC329AA=="
 }
