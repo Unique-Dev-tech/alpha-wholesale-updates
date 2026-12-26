@@ -1,8 +1,8 @@
 {
-  "version": "1.6.1",
-  "url": "https://github.com/Unique-Dev-tech/alpha-wholesale-updates/releases/download/ashur-gate-v1.6.1/Alpha-Wholesale-Ashur-Gate-1.6.1.exe",
-  "size": 125439820,
-  "sha256": "927750cf7453b54ece68fb40365f3c7c5cdb7db1a1439f19732d931ede865444",
-  "notes": "Ashur Gate: safes and transfers between them, cancel purchases and supplier payments, reports count later payments, and the program repairs itself after a problem.",
-  "sig": "9k+1FBqDNaM22/IbttbZXZbh2aBJeT6Wv8fnAHkyzIlOEHwsfziSN+4xvEoFlTeSAqIfHsKAMA7ZWC2eC329AA=="
+  "version": "1.6.2",
+  "url": "https://github.com/Unique-Dev-tech/alpha-wholesale-updates/releases/download/ashur-gate-v1.6.2/Alpha-Wholesale-Ashur-Gate-1.6.2.exe",
+  "size": 125439709,
+  "sha256": "6ad3c62262951fc02a6dc96e014da1d1839610dbbf6c044f40d0b65399a044dd",
+  "notes": "Ashur Gate: the profit total in Arabic and Kurdish reports is now correct (it showed the percent instead of the amount).",
+  "sig": "WwXXeukNEpNqd8ndFh3CESP6ZQblJ7KuAlbt9g5GcsESqupsW0nXmVrno5yZzExz0NnjGFTds5CPuyHQthnkCQ=="
 }
